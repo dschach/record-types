@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.1](https://github.com/dschach/record-types/compare/v1.8.0...v1.8.1) (2026-12-01)
+
+
+### Chores
+
+* **renovate:** require dashboard approval for all updates ([#307](https://github.com/dschach/record-types/issues/307)) ([c267642](https://github.com/dschach/record-types/commit/c2676421a63a9d67261758b3c95847e847425d7b))
+
 ## [1.8.0](https://github.com/dschach/record-types/compare/v1.7.0...v1.8.0) (2026-11-26)
 
 
