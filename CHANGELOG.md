@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.8.1](https://github.com/dschach/record-types/compare/v1.8.0...v1.8.1) (2026-12-08)
+
+
+### Chores
+
+* **renovate:** require dashboard approval for all updates ([#307](https://github.com/dschach/record-types/issues/307)) ([c267642](https://github.com/dschach/record-types/commit/c2676421a63a9d67261758b3c95847e847425d7b))
+
+
+### Documentation
+
+* **sfdox:** add a configuration file for Salesforce Documenter ([#309](https://github.com/dschach/record-types/issues/309)) ([77e0f6a](https://github.com/dschach/record-types/commit/77e0f6a91949da47211ae500b9ebc599e88805d3))
+
 ## [1.8.0](https://github.com/dschach/record-types/compare/v1.7.0...v1.8.0) (2026-11-26)
 
 
