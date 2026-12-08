@@ -40,3 +40,8 @@ $RECYCLE.BIN/
 .env
 .vscode/settings.json
 .pmdCache
+
+# Files that Salesforce Documenter and Zensical write
+/docs_src/
+/zensical.toml
+/site/
