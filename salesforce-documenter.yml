@@ -1,0 +1,26 @@
+# The configuration of Salesforce Documenter (the npm package sfdox) for this repository.
+# A setting that is not in this file uses its default.
+
+site:
+  title: Record Types
+  # The address of the project root on GitHub. Each class and member gets a link to its line of the source.
+  repositoryUrl: https://github.com/dschach/record-types/blob/main
+  # The folder docs has the ApexDox site, so the built site goes to another folder.
+  siteDir: site
+  # The home page of the site is the README, as written.
+  homePage: README.md
+
+# The source folders are the package directories of sfdx-project.json: force-app and unpackaged.
+sources:
+  - useSfdxProjectJson: true
+
+apex:
+  groups:
+    pages:
+      RecordTypes:
+        title: Record Types
+
+# Each file of this list is a page of the site. A file that is not in this list is not a page.
+pages:
+  - id: changelog
+    source: CHANGELOG.md
