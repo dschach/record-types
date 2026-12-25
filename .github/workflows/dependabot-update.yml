@@ -40,11 +40,11 @@ jobs:
     uses: x2od/.github/.github/workflows/dependabot-reusable.yml@main
     with:
       autoapprove-production: minor,patch,security
-      automerge-production: minor,patch,security
+      # automerge-production: minor,patch,security
       autoapprove-development: minor,patch,security
-      automerge-development: minor,patch,security
+      # automerge-development: minor,patch,security
       autoapprove-indirect: minor,patch,security
-      automerge-indirect: minor,patch,security
+      # automerge-indirect: minor,patch,security
     secrets:
       # Optional PAT. Store it 2 times in this repository, with this same name: as a
       # Dependabot secret (runs that Dependabot starts can read only Dependabot
