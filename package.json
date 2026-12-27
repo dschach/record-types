@@ -25,7 +25,6 @@
     "updateHighlight": "sh doc-assets/updateHighlight.sh"
   },
   "devDependencies": {
-    "@prettier/plugin-xml": "^3.4.2",
     "@x2od/prettier-config": "^0.9.1",
     "highlightjs-apex": "^1.66.0",
     "husky": "^9.1.7",
